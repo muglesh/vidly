@@ -1,0 +1,4 @@
+{
+    "jwtPrivateKey": "mykey",
+    "db":"mongodb://localhost/Vidly_tests"
+}
