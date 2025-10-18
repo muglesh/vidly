@@ -12,7 +12,7 @@ const port = process.env.PORT || 3000;
 // Set up logging first to catch any early errors
 log();
 config();
-prod();
+prod(app);
 validate();
 setupRoutes(app);
 connectDatabase();

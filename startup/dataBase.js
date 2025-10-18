@@ -5,7 +5,10 @@ const config = require('config');
 module.exports = function () {
 	const db = config.get("db");
     mongoose
-	.connect(db)
+	.connect(db, {
+		useNewUrlParser: true,
+		useUnifiedTopology: true
+	})
 	.then(() => winston.info(`connected to ${db}`))
 	.catch((err) => winston.error("Could not connect to database", err));
 };
